@@ -1,0 +1,18 @@
+[
+  {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "first_name": "John",
+    "last_name": "Doe",
+    "postal": "12345",
+    "products": ["Sauce Labs Backpack"]
+  },
+  {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "first_name": "Jane",
+    "last_name": "Smith",
+    "postal": "54321",
+    "products": ["Sauce Labs Bike Light", "Sauce Labs Bolt T-Shirt", "Sauce Labs Onesie"]
+  }
+]

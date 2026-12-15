@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","5271","second test","","Wed Nov 26 10:48:36 IST 2025","passed","Wed Nov 26 10:48:41 IST 2025","","UIBasictest.spec.js","",""
+"","4966","@web checkbox handling","","Wed Nov 26 10:49:08 IST 2025","passed","Wed Nov 26 10:49:13 IST 2025","","UIBasictest.spec.js","",""
+"","18301","dropdown handling","","Wed Nov 26 10:48:42 IST 2025","passed","Wed Nov 26 10:49:01 IST 2025","","UIBasictest.spec.js","",""
+"","5362","RadioButton handling","","Wed Nov 26 10:49:01 IST 2025","passed","Wed Nov 26 10:49:07 IST 2025","","UIBasictest.spec.js","",""
+"","478","child window handling","","Wed Nov 26 10:49:13 IST 2025","passed","Wed Nov 26 10:49:14 IST 2025","","UIBasictest.spec.js","",""
